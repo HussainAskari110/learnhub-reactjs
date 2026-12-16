@@ -1,0 +1,39 @@
+{
+  "skills": [
+    {
+      "name": "React Components",
+      "desc": "Practise building reusable page sections with functional components and props.",
+      "skills": ["React", "JSX", "Props"],
+      "category": "Frontend",
+      "level": 65
+    },
+    {
+      "name": "JavaScript",
+      "desc": "Use JavaScript to connect interface elements and work with application data.",
+      "skills": ["ES modules", "Arrays", "Async functions"],
+      "category": "Programming",
+      "level": 70
+    },
+    {
+      "name": "Responsive Styling",
+      "desc": "Build layouts that adapt to different screen sizes using utility classes.",
+      "skills": ["Tailwind CSS", "Grid", "Flexbox"],
+      "category": "Web design",
+      "level": 75
+    },
+    {
+      "name": "Working with APIs",
+      "desc": "Practise requesting remote data and displaying results in a React interface.",
+      "skills": ["Fetch", "HTTPS", "JSON"],
+      "category": "Data",
+      "level": 60
+    },
+    {
+      "name": "Accessible UI",
+      "desc": "Use semantic sections, helpful labels, and clear interface feedback.",
+      "skills": ["Semantic HTML", "Labels", "Error states"],
+      "category": "Interface",
+      "level": 80
+    }
+  ]
+}
