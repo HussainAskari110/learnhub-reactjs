@@ -14,6 +14,9 @@ import { ProductBanner } from "./components/ProductBanner";
 import { SkillsSection } from "./components/SkillsSection";
 import { StudentInformation } from "./components/StudentInformation";
 import { StudentInformationUpdated } from "./components/StudentInformationUpdated";
+import { ProductListApi } from "./components/ProductListApi";
+import { StudentListApi } from "./components/StudentListApi";
+import { ContactForm } from "./components/ContactForm";
 
 const cards = [
   {
@@ -72,6 +75,9 @@ function App() {
           studentDescription="ent through coursework."
           studentCourses={["Web  Lab"]}
         />
+        <ProductListApi />
+        <StudentListApi />
+        <ContactForm />
         <CardsSection
           title="Learning, building, and growing."
           description="Explore the areas of my studies and the work I will add as my experience grows. The details below are editable placeholders."
